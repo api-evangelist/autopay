@@ -137,6 +137,9 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -149,7 +152,7 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -218,6 +221,12 @@ artifacts:
   kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/autopay-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -267,33 +276,63 @@ artifacts:
   openapi/autopay-vehicle-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/autopay-accounting-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-accounting-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/autopay-booking-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-booking-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/autopay-customer-club-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-customer-club-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/autopay-fleet-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-fleet-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/autopay-parking-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-parking-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/autopay-payment-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-payment-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/autopay-permit-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-permit-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/autopay-statistics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-statistics-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/autopay-status-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-status-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/autopay-vehicle-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/autopay-vehicle-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
